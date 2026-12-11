@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information Portal</title>
+</head>
+<body>
+
+    <header>
+        <h1 align="center">Student Information Portal</h1>
+        <p align="center">
+            Welcome to the Student Information Portal.
+            This website provides student details, subjects,
+            hobbies and college admission information.
+        </p>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <!-- Student Information -->
+        <section>
+            <h2>Student Information</h2>
+
+            <table border="1" cellpadding="10">
+                <tr>
+                    <th>Name</th>
+                    <th>Roll Number</th>
+                    <th>Course</th>
+                    <th>Email</th>
+                </tr>
+
+                <tr>
+                    <td>Rahul Sharma</td>
+                    <td>101</td>
+                    <td>BCA</td>
+                    <td>rahul@gmail.com</td>
+                </tr>
+
+                <tr>
+                    <td>Amit Kumar</td>
+                    <td>102</td>
+                    <td>BCA</td>
+                    <td>amit@gmail.com</td>
+                </tr>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Subjects List -->
+        <section>
+            <h2>My Subjects</h2>
+
+            <ol>
+                <li>Computer Fundamentals</li>
+                <li>Programming in C</li>
+                <li>HTML</li>
+                <li>Mathematics</li>
+                <li>English</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- Hobbies List -->
+        <section>
+            <h2>My Hobbies</h2>
+
+            <ul>
+                <li>Playing Cricket</li>
+                <li>Listening to Music</li>
+                <li>Reading Books</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- Student Profile Image -->
+        <section>
+            <h2>Student Profile</h2>
+
+            <img src="student.jpg"
+                 alt="Student Profile Image"
+                 width="200"
+                 height="200">
+        </section>
+
+        <hr>
+
+        <!-- College Website -->
+        <section>
+            <h2>College Website</h2>
+
+            <p>Visit our college website:</p>
+
+            <a href="https://www.example.com" target="_blank">
+                Visit College Website
+            </a>
+        </section>
+
+        <hr>
+
+        <!-- College Admission Form -->
+        <section>
+            <h2>College Admission Form</h2>
+
+            <form>
+
+                <label>Student Name:</label>
+                <input type="text" name="student_name" required>
+                <br><br>
+
+                <label>Father's Name:</label>
+                <input type="text" name="father_name">
+                <br><br>
+
+                <label>Date of Birth:</label>
+                <input type="date" name="dob">
+                <br><br>
+
+                <label>Email:</label>
+                <input type="email" name="email" required>
+                <br><br>
+
+                <label>Mobile Number:</label>
+                <input type="tel" name="mobile">
+                <br><br>
+
+                <label>Gender:</label>
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+                <br><br>
+
+                <label>Select Course:</label>
+                <select name="course">
+                    <option>BCA</option>
+                    <option>BBA</option>
+                    <option>BA</option>
+                    <option>B.Sc</option>
+                    <option>B.Com</option>
+                </select>
+                <br><br>
+
+                <label>Address:</label>
+                <textarea name="address" rows="4" cols="30"></textarea>
+                <br><br>
+
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+
+            </form>
+        </section>
+
+    </main>
+
+
+</body>
+</html>
